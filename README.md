@@ -1,23 +1,25 @@
-# C++ Algorithms Coursework
+# C++ Algorithms
 
-A selection of 2023 CS323 coursework implementations recovered from Sadman
-Saquib's local files. Each source is a standalone demonstration with its own
-`main()` and embedded or randomly generated input.
+A collection of C++ implementations from CS323 in 2023, covering sorting,
+matching, graph traversal, selection, and dynamic programming.
 
-| Source | Topic |
+Each file is a standalone program with its own input example and `main()` function.
+
+## Algorithms
+
+| File | What it demonstrates |
 | --- | --- |
-| `stable_matching.cpp` | Gale-Shapley preference matching and proposal trace |
-| `merge_sort.cpp` | Recursive divide-and-conquer sorting |
-| `median_selection.cpp` | Median-of-medians selection experiment with built-in cases |
-| `graph_traversal.cpp` | Fixed-size BFS/DFS and reachability-intersection experiment |
-| `weighted_interval_scheduling.cpp` | Dynamic programming with solution reconstruction |
-| `longest_common_subsequence.cpp` | Dynamic programming for subsequence length |
-| `knapsack.cpp` | 0/1 knapsack dynamic programming |
+| `stable_matching.cpp` | Gale-Shapley matching with a trace of proposals and rejections |
+| `merge_sort.cpp` | Recursive sorting by splitting and merging lists |
+| `median_selection.cpp` | Median-of-medians selection with built-in test cases |
+| `graph_traversal.cpp` | BFS, DFS, and a reachability-intersection example |
+| `weighted_interval_scheduling.cpp` | Maximum-weight compatible intervals and solution reconstruction |
+| `longest_common_subsequence.cpp` | Dynamic programming to find an LCS length |
+| `knapsack.cpp` | Dynamic programming for the 0/1 knapsack problem |
 
 ## Build and run
 
-Requires GCC or another compiler supporting GNU C++17; Make builds each file
-separately. Some coursework arrays use GNU variable-length-array extensions.
+Requires a compiler supporting GNU C++17 and Make.
 
 ```sh
 make
@@ -26,25 +28,15 @@ make
 ./build/weighted_interval_scheduling
 ```
 
-Or compile a single example on Windows with MinGW:
+You can also compile one program at a time:
 
 ```sh
-g++ -std=gnu++17 src/merge_sort.cpp -o merge_sort.exe
-./merge_sort.exe
+g++ -std=gnu++17 src/merge_sort.cpp -o merge_sort
+./merge_sort
 ```
 
-The merge-sort example prints the integers 1 through 9 in sorted order. The
-three dynamic-programming demonstrations generate their own inputs, so exact
-output varies between runs.
+The merge-sort example prints `1 2 3 4 5 6 7 8 9`. The scheduling, LCS, and
+knapsack programs generate their inputs, so their output varies between runs.
 
-## Coursework scope
-
-These are archived learning implementations, not a general-purpose library.
-The graph example uses fixed sizes and is not a complete general SCC solver.
-Median selection is experimental; its own cases should be checked before
-reusing it. Merge sort assumes a nonempty input vector. Broader input validation
-and exhaustive correctness/performance claims are outside this archive.
-
-Only student-number comments and source filenames were changed for export.
-Duplicate/debug revisions were omitted. Standard algorithms and course
-pseudocode retain their educational context; see [source notes](SOURCE_NOTES.md).
+Examples use fixed-size or generated inputs. See [implementation notes](SOURCE_NOTES.md)
+for details about the graph and selection programs.
