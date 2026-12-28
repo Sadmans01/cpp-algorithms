@@ -8,3 +8,7 @@ all: $(TARGETS)
 build/%: src/%.cpp
 	mkdir -p build
 	$(CXX) $(CXXFLAGS) $< -o $@
+
+build/matrix_layout: examples/matrix-layout/main.cpp
+	mkdir -p build
+	$(CXX) $(CXXFLAGS) $< -o $@

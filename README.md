@@ -40,3 +40,17 @@ knapsack programs generate their inputs, so their output varies between runs.
 
 Examples use fixed-size or generated inputs. See [implementation notes](SOURCE_NOTES.md)
 for details about the graph and selection programs.
+
+## Matrix layout example
+
+The [matrix layout example](examples/matrix-layout/README.md) compares row-major
+and column-major filling and validates the supplied matrix size. This CS316
+project was built with Arooj Manzar in 2023.
+
+## Sample output
+
+Running `./build/merge_sort` prints:
+
+```text
+Sorted list: 1 2 3 4 5 6 7 8 9
+```
